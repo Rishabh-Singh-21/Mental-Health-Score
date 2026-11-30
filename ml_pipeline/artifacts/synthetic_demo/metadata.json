@@ -1,0 +1,58 @@
+{
+  "artifact_kind": "synthetic_demo",
+  "dataset_reference": "synthetic:generated-study-progress-v1",
+  "dataset_version": "1",
+  "target": "synthetic_study_progress_points",
+  "target_definition": "Generated synthetic study-progress points from an illustrative formula; not a psychological measure.",
+  "features": [
+    "planning_consistency",
+    "study_blocks_per_week",
+    "break_routine",
+    "study_environment"
+  ],
+  "excluded_columns": [
+    "synthetic_record_id"
+  ],
+  "id_columns": [
+    "synthetic_record_id"
+  ],
+  "group_column": null,
+  "model_name": "ridge",
+  "training_config": {
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "random_seed": 429,
+    "tune": true
+  },
+  "metrics": {
+    "train": {
+      "mae": 2.0583727597930435,
+      "rmse": 2.6126689722573175,
+      "r2": 0.7280737205835073
+    },
+    "test": {
+      "mae": 1.9172190128469457,
+      "rmse": 2.5187980363102045,
+      "r2": 0.7188204099228293
+    },
+    "cv": {
+      "mae": 2.1019177813172893,
+      "rmse": 2.6604307515623646,
+      "r2": 0.7114860065206017
+    },
+    "cv_mae": 2.1019177813172893
+  },
+  "dataset_rows_before_cleaning": 482,
+  "duplicate_rows_removed": 2,
+  "training_rows": 384,
+  "test_rows": 96,
+  "dependencies": {
+    "scikit_learn": "1.9.1"
+  },
+  "trained_at_utc": "2026-11-25T15:41:11.701114+00:00",
+  "license_reference": null,
+  "permission_reference": null,
+  "sha256": "02051fb25c7fac7e58a4ea1f15700bee32c6589d47a9a877c6cf0903bb28df98",
+  "artifact_filename": "pipeline.joblib",
+  "prediction_enabled": false
+}

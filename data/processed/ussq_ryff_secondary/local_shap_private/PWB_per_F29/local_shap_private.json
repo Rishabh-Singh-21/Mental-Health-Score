@@ -1,0 +1,197 @@
+[
+  {
+    "baseline": 30.151395408758315,
+    "prediction": 25.841290776022245,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU7",
+        "contribution": -1.377004972139343
+      },
+      {
+        "feature": "EU9",
+        "contribution": -1.2786729525980975
+      },
+      {
+        "feature": "EU3",
+        "contribution": -0.7859444717326685
+      },
+      {
+        "feature": "EU19",
+        "contribution": -0.5555643717296694
+      },
+      {
+        "feature": "EU11",
+        "contribution": 0.4304044534785017
+      },
+      {
+        "feature": "EU20",
+        "contribution": -0.4185594539877717
+      },
+      {
+        "feature": "EU10",
+        "contribution": -0.37584932656560543
+      },
+      {
+        "feature": "EU13",
+        "contribution": 0.37463700152672363
+      }
+    ]
+  },
+  {
+    "baseline": 30.151395408758315,
+    "prediction": 30.992476162877473,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU7",
+        "contribution": 0.9372890986830823
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.4719925757734447
+      },
+      {
+        "feature": "EU14",
+        "contribution": -0.39626856093622426
+      },
+      {
+        "feature": "EU3",
+        "contribution": 0.3871069786145979
+      },
+      {
+        "feature": "EU2",
+        "contribution": -0.33036405262282337
+      },
+      {
+        "feature": "EU21",
+        "contribution": -0.31379626996508103
+      },
+      {
+        "feature": "EU19",
+        "contribution": 0.2926255087736427
+      },
+      {
+        "feature": "EU12",
+        "contribution": -0.2352109171212566
+      }
+    ]
+  },
+  {
+    "baseline": 30.151395408758315,
+    "prediction": 31.72994232620305,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU21",
+        "contribution": 1.255185079860324
+      },
+      {
+        "feature": "EU3",
+        "contribution": -0.7859444717326685
+      },
+      {
+        "feature": "EU2",
+        "contribution": 0.7708494561199213
+      },
+      {
+        "feature": "EU29",
+        "contribution": 0.5265039439489826
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.4719925757734447
+      },
+      {
+        "feature": "EU10",
+        "contribution": -0.37584932656560543
+      },
+      {
+        "feature": "EU5",
+        "contribution": -0.3332390194056545
+      },
+      {
+        "feature": "EU12",
+        "contribution": 0.29935934906341743
+      }
+    ]
+  },
+  {
+    "baseline": 30.151395408758315,
+    "prediction": 30.573397699175423,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU7",
+        "contribution": -1.377004972139343
+      },
+      {
+        "feature": "EU9",
+        "contribution": 0.9259355863641396
+      },
+      {
+        "feature": "EU19",
+        "contribution": 0.7167204490252989
+      },
+      {
+        "feature": "EU20",
+        "contribution": -0.4185594539877717
+      },
+      {
+        "feature": "EU3",
+        "contribution": 0.3871069786145979
+      },
+      {
+        "feature": "EU2",
+        "contribution": -0.33036405262282337
+      },
+      {
+        "feature": "EU21",
+        "contribution": -0.31379626996508103
+      },
+      {
+        "feature": "EU12",
+        "contribution": 0.29935934906341743
+      }
+    ]
+  },
+  {
+    "baseline": 30.151395408758315,
+    "prediction": 30.74518979830353,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU11",
+        "contribution": 0.4304044534785017
+      },
+      {
+        "feature": "EU20",
+        "contribution": -0.4185594539877717
+      },
+      {
+        "feature": "EU3",
+        "contribution": 0.3871069786145979
+      },
+      {
+        "feature": "EU2",
+        "contribution": -0.33036405262282337
+      },
+      {
+        "feature": "EU21",
+        "contribution": -0.31379626996508103
+      },
+      {
+        "feature": "EU19",
+        "contribution": 0.2926255087736427
+      },
+      {
+        "feature": "EU5",
+        "contribution": 0.2726501067864446
+      },
+      {
+        "feature": "EU12",
+        "contribution": -0.2352109171212566
+      }
+    ]
+  }
+]

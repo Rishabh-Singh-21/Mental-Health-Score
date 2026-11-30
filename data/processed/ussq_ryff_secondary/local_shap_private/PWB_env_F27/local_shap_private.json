@@ -1,0 +1,197 @@
+[
+  {
+    "baseline": 29.78777740575333,
+    "prediction": 28.53179187291114,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU8",
+        "contribution": -1.870614996895326
+      },
+      {
+        "feature": "EU12",
+        "contribution": 1.219078246074209
+      },
+      {
+        "feature": "EU7",
+        "contribution": -0.8625731745352748
+      },
+      {
+        "feature": "EU3",
+        "contribution": -0.6999946015946207
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.5593894347820565
+      },
+      {
+        "feature": "EU2",
+        "contribution": 0.3810838339506569
+      },
+      {
+        "feature": "EU9",
+        "contribution": -0.27097440406270923
+      },
+      {
+        "feature": "EU6",
+        "contribution": 0.25450684296834675
+      }
+    ]
+  },
+  {
+    "baseline": 29.78777740575333,
+    "prediction": 27.93493682068864,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU9",
+        "contribution": -1.1450853849101585
+      },
+      {
+        "feature": "EU12",
+        "contribution": -1.0384740614706223
+      },
+      {
+        "feature": "EU3",
+        "contribution": -0.6999946015946207
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.5593894347820565
+      },
+      {
+        "feature": "EU8",
+        "contribution": 0.453130340862843
+      },
+      {
+        "feature": "EU2",
+        "contribution": -0.4297328340294642
+      },
+      {
+        "feature": "EU23",
+        "contribution": -0.41512610307022413
+      },
+      {
+        "feature": "EU11",
+        "contribution": 0.41075857075816435
+      }
+    ]
+  },
+  {
+    "baseline": 29.78777740575333,
+    "prediction": 30.800448415123615,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU9",
+        "contribution": 0.60313657678474
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.5593894347820565
+      },
+      {
+        "feature": "EU3",
+        "contribution": 0.5499957583957733
+      },
+      {
+        "feature": "EU8",
+        "contribution": 0.453130340862843
+      },
+      {
+        "feature": "EU2",
+        "contribution": -0.4297328340294642
+      },
+      {
+        "feature": "EU12",
+        "contribution": -0.2859566256223453
+      },
+      {
+        "feature": "EU14",
+        "contribution": -0.2775794299465332
+      },
+      {
+        "feature": "EU28",
+        "contribution": 0.1879059685714955
+      }
+    ]
+  },
+  {
+    "baseline": 29.78777740575333,
+    "prediction": 31.372001844957367,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU3",
+        "contribution": -1.9499849615850147
+      },
+      {
+        "feature": "EU9",
+        "contribution": 0.60313657678474
+      },
+      {
+        "feature": "EU7",
+        "contribution": 0.587129639809725
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.5593894347820565
+      },
+      {
+        "feature": "EU12",
+        "contribution": 0.46656081022593177
+      },
+      {
+        "feature": "EU8",
+        "contribution": 0.453130340862843
+      },
+      {
+        "feature": "EU10",
+        "contribution": 0.44665272415072427
+      },
+      {
+        "feature": "EU11",
+        "contribution": 0.41075857075816435
+      }
+    ]
+  },
+  {
+    "baseline": 29.78777740575333,
+    "prediction": 28.24437391546448,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "EU3",
+        "contribution": -1.9499849615850147
+      },
+      {
+        "feature": "EU12",
+        "contribution": -1.0384740614706223
+      },
+      {
+        "feature": "EU20",
+        "contribution": 0.5593894347820565
+      },
+      {
+        "feature": "EU8",
+        "contribution": 0.453130340862843
+      },
+      {
+        "feature": "EU23",
+        "contribution": -0.41512610307022413
+      },
+      {
+        "feature": "EU11",
+        "contribution": 0.41075857075816435
+      },
+      {
+        "feature": "EU10",
+        "contribution": -0.39082113363188375
+      },
+      {
+        "feature": "EU2",
+        "contribution": 0.3810838339506569
+      }
+    ]
+  }
+]

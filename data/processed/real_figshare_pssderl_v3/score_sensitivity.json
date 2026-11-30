@@ -1,0 +1,47 @@
+{
+  "primary_key": [
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    13
+  ],
+  "alternate_key": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    13
+  ],
+  "primary": {
+    "count": 1105,
+    "min": 0,
+    "max": 54,
+    "mean": 31.464253393665157,
+    "std": 5.105307518971773,
+    "median": 32.0,
+    "q1": 29.0,
+    "q3": 35.0
+  },
+  "alternate": {
+    "count": 1105,
+    "min": 8,
+    "max": 46,
+    "mean": 30.852488687782806,
+    "std": 4.485984177003999,
+    "median": 31.0,
+    "q1": 28.0,
+    "q3": 34.0
+  },
+  "absolute_difference": {
+    "mean": 1.6579185520361992,
+    "max": 8,
+    "share_different": 0.5864253393665159,
+    "pearson_correlation": 0.8869847208957584
+  },
+  "per_row_scores_in_git_ignored_location": true
+}

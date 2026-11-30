@@ -1,0 +1,136 @@
+﻿{
+    "files":  [
+                  {
+                      "id":  50645217,
+                      "name":  "Perceived Stress of Students During Emergency Remote Learning.pdf",
+                      "size":  90377,
+                      "is_link_only":  false,
+                      "download_url":  "https://ndownloader.figshare.com/files/50645217",
+                      "supplied_md5":  "1f5205fdf51bf6680debec828fda963c",
+                      "computed_md5":  "1f5205fdf51bf6680debec828fda963c",
+                      "mimetype":  "application/pdf"
+                  }
+              ],
+    "folder_structure":  {
+
+                         },
+    "authors":  [
+                    {
+                        "id":  20111100,
+                        "full_name":  "Sharisha Shanbhog",
+                        "first_name":  "Sharisha",
+                        "last_name":  "Shanbhog",
+                        "is_active":  true,
+                        "url_name":  "Sharisha_Shanbhog",
+                        "orcid_id":  "0000-0001-7890-2416"
+                    },
+                    {
+                        "id":  20129666,
+                        "full_name":  "Jeevan Medikonda",
+                        "first_name":  "Jeevan",
+                        "last_name":  "Medikonda",
+                        "is_active":  false,
+                        "url_name":  "_",
+                        "orcid_id":  "0000-0003-2271-3602"
+                    },
+                    {
+                        "id":  20129668,
+                        "full_name":  "Shweta Rai",
+                        "first_name":  "Shweta",
+                        "last_name":  "Rai",
+                        "is_active":  false,
+                        "url_name":  "_",
+                        "orcid_id":  "0000-0002-9338-5450"
+                    },
+                    {
+                        "id":  20129671,
+                        "full_name":  "Rayan Charls Mathias",
+                        "first_name":  "Rayan",
+                        "last_name":  "Charls Mathias",
+                        "is_active":  false,
+                        "url_name":  "_",
+                        "orcid_id":  "0000-0001-6612-5736"
+                    }
+                ],
+    "custom_fields":  [
+
+                      ],
+    "figshare_url":  "https://figshare.com/articles/journal_contribution/_b_Perceived_Stress_of_Students_During_Emergency_Remote_Learning_PSSDERL_Questionnaire_b_/27860535",
+    "download_disabled":  false,
+    "description":  "\u003cp dir=\"ltr\"\u003eThis study is based on the assessments of different stressors that students perceive as contributing factors to their stress levels during Emergency Remote Learning\u003c/p\u003e",
+    "funding":  null,
+    "funding_list":  [
+
+                     ],
+    "version":  1,
+    "status":  "public",
+    "size":  90377,
+    "created_date":  "2024-11-20T06:25:41Z",
+    "modified_date":  "2024-11-20T06:25:42Z",
+    "is_public":  true,
+    "is_confidential":  false,
+    "is_metadata_record":  false,
+    "confidential_reason":  "",
+    "metadata_reason":  "",
+    "license":  {
+                    "value":  1,
+                    "name":  "CC BY 4.0",
+                    "url":  "https://creativecommons.org/licenses/by/4.0/"
+                },
+    "tags":  [
+                 "Emergency remote learning",
+                 "Perceived stress",
+                 "Indian Higher Education Students"
+             ],
+    "keywords":  [
+                     "Emergency remote learning",
+                     "Perceived stress",
+                     "Indian Higher Education Students"
+                 ],
+    "categories":  [
+                       {
+                           "id":  30301,
+                           "title":  "Educational psychology",
+                           "parent_id":  30295,
+                           "path":  "/30292/30295/30301",
+                           "source_id":  "520102",
+                           "taxonomy_id":  100
+                       }
+                   ],
+    "references":  [
+
+                   ],
+    "has_linked_file":  false,
+    "citation":  "Shanbhog, Sharisha; Medikonda, Jeevan; Rai, Shweta; Charls Mathias, Rayan (2024). Perceived Stress of Students During Emergency Remote Learning (PSSDERL)Questionnaire. figshare. Journal contribution. https://doi.org/10.6084/m9.figshare.27860535.v1",
+    "related_materials":  [
+
+                          ],
+    "is_embargoed":  false,
+    "embargo_date":  null,
+    "embargo_type":  null,
+    "embargo_title":  "",
+    "embargo_reason":  "",
+    "embargo_options":  [
+
+                        ],
+    "id":  27860535,
+    "title":  "\u003cb\u003ePerceived Stress of Students During Emergency Remote Learning (PSSDERL)Questionnaire\u003c/b\u003e",
+    "doi":  "10.6084/m9.figshare.27860535.v1",
+    "handle":  "",
+    "url":  "https://api.figshare.com/v2/articles/27860535",
+    "published_date":  "2024-11-20T06:25:41Z",
+    "thumb":  "https://s3-eu-west-1.amazonaws.com/pfigshare-u-previews/50645217/thumb.png",
+    "defined_type":  6,
+    "defined_type_name":  "journal contribution",
+    "group_id":  null,
+    "url_private_api":  "https://api.figshare.com/v2/account/articles/27860535",
+    "url_public_api":  "https://api.figshare.com/v2/articles/27860535",
+    "url_private_html":  "https://figshare.com/account/articles/27860535",
+    "url_public_html":  "https://figshare.com/articles/journal_contribution/_b_Perceived_Stress_of_Students_During_Emergency_Remote_Learning_PSSDERL_Questionnaire_b_/27860535",
+    "timeline":  {
+                     "posted":  "2024-11-20T06:25:41",
+                     "firstOnline":  "2024-11-20"
+                 },
+    "resource_title":  null,
+    "resource_doi":  null
+}

@@ -1,0 +1,258 @@
+{
+  "baseline": 31.019886600667522,
+  "prediction": 31.535480238330734,
+  "additivity_verified": true,
+  "input_values": {
+    "SDD_2": 21,
+    "SDD_3": "4th Year",
+    "SE_ERL1": "Within India",
+    "SE_ERL2": "Urban",
+    "SE_ERL3": "Grandparents",
+    "SE_ERL4": "Always",
+    "SE_ERL7": "Yes",
+    "ERL-1": 1,
+    "ERL-2": 3,
+    "ERL-3": 2,
+    "ERL-4": 0,
+    "ERL-5": 2,
+    "ERL-6": 2,
+    "ERL-7": 3,
+    "ERL-8": 0,
+    "ERL-9": 0,
+    "ERL-10": 0,
+    "ERL-11": 0,
+    "ERL-12": 0,
+    "ERL-13": 2,
+    "ERL-14": 2,
+    "ERL-15": 3,
+    "ERL-16": 2,
+    "ERL-17": 3,
+    "ERL-18": 4,
+    "ERL-19": 2,
+    "ERL-20": 2
+  },
+  "features": [
+    {
+      "feature": "numeric__ERL-1",
+      "contribution": 0.426224624280585,
+      "direction": "higher",
+      "transformed_value": -1.2370168112619122
+    },
+    {
+      "feature": "numeric__ERL-7",
+      "contribution": 0.3299432069307659,
+      "direction": "higher",
+      "transformed_value": 0.7847565606243274
+    },
+    {
+      "feature": "numeric__ERL-2",
+      "contribution": 0.27547855000942945,
+      "direction": "higher",
+      "transformed_value": 0.228366958620775
+    },
+    {
+      "feature": "numeric__ERL-4",
+      "contribution": 0.24012182653881609,
+      "direction": "higher",
+      "transformed_value": -1.9484683631519304
+    },
+    {
+      "feature": "categorical__SDD_3_4th Year",
+      "contribution": -0.17716245042625814,
+      "direction": "lower",
+      "transformed_value": 1.0
+    },
+    {
+      "feature": "numeric__ERL-18",
+      "contribution": 0.17146241162903608,
+      "direction": "higher",
+      "transformed_value": 1.1298230704883465
+    },
+    {
+      "feature": "numeric__ERL-9",
+      "contribution": -0.1454487065039575,
+      "direction": "lower",
+      "transformed_value": -1.8988136121228474
+    },
+    {
+      "feature": "categorical__SDD_3_3rd Year",
+      "contribution": -0.1313760406966321,
+      "direction": "lower",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "categorical__SE_ERL4_Sometimes",
+      "contribution": -0.11855753363575787,
+      "direction": "lower",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "numeric__ERL-11",
+      "contribution": -0.09547829806804657,
+      "direction": "lower",
+      "transformed_value": -1.7582308372646185
+    },
+    {
+      "feature": "categorical__SE_ERL2_Rural",
+      "contribution": 0.09491120625287294,
+      "direction": "higher",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "numeric__ERL-13",
+      "contribution": -0.08801403195597231,
+      "direction": "lower",
+      "transformed_value": -0.2650868601229705
+    },
+    {
+      "feature": "numeric__ERL-20",
+      "contribution": -0.08721704011666588,
+      "direction": "lower",
+      "transformed_value": -0.2252349322672524
+    },
+    {
+      "feature": "numeric__ERL-5",
+      "contribution": -0.0789042201731354,
+      "direction": "lower",
+      "transformed_value": -0.5239996009457809
+    },
+    {
+      "feature": "numeric__ERL-12",
+      "contribution": -0.07483361484482884,
+      "direction": "lower",
+      "transformed_value": -1.699533742685127
+    },
+    {
+      "feature": "numeric__ERL-10",
+      "contribution": 0.06236410957761109,
+      "direction": "higher",
+      "transformed_value": -1.6694751674066595
+    },
+    {
+      "feature": "categorical__SE_ERL3_Grandparents",
+      "contribution": -0.05459247834980488,
+      "direction": "lower",
+      "transformed_value": 1.0
+    },
+    {
+      "feature": "numeric__ERL-19",
+      "contribution": -0.05167567826109007,
+      "direction": "lower",
+      "transformed_value": -0.7074673554539904
+    },
+    {
+      "feature": "numeric__ERL-17",
+      "contribution": 0.045916777504608035,
+      "direction": "higher",
+      "transformed_value": 0.3366751044324266
+    },
+    {
+      "feature": "categorical__SE_ERL7_No",
+      "contribution": 0.035598048381507395,
+      "direction": "higher",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "categorical__SE_ERL3_Parents",
+      "contribution": 0.02808950156904757,
+      "direction": "higher",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "numeric__ERL-14",
+      "contribution": -0.02766711646690965,
+      "direction": "lower",
+      "transformed_value": -0.4062485491617562
+    },
+    {
+      "feature": "numeric__ERL-3",
+      "contribution": -0.026622160766273738,
+      "direction": "lower",
+      "transformed_value": -0.28541478456099423
+    },
+    {
+      "feature": "categorical__SE_ERL3_Alone",
+      "contribution": -0.025834719957783817,
+      "direction": "lower",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "numeric__ERL-8",
+      "contribution": -0.025125753404572605,
+      "direction": "lower",
+      "transformed_value": -1.3393121950351263
+    },
+    {
+      "feature": "numeric__ERL-15",
+      "contribution": -0.023123616455122828,
+      "direction": "lower",
+      "transformed_value": 0.3300022841305766
+    },
+    {
+      "feature": "numeric__ERL-6",
+      "contribution": 0.022531141142826526,
+      "direction": "higher",
+      "transformed_value": -0.3784639483824278
+    },
+    {
+      "feature": "numeric__SDD_2",
+      "contribution": -0.021629233676940203,
+      "direction": "lower",
+      "transformed_value": 0.5677618680105627
+    },
+    {
+      "feature": "categorical__SE_ERL7_Yes",
+      "contribution": 0.02154276955872774,
+      "direction": "higher",
+      "transformed_value": 1.0
+    },
+    {
+      "feature": "categorical__SE_ERL4_Never",
+      "contribution": 0.020214940905570983,
+      "direction": "higher",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "categorical__SE_ERL1_Within India",
+      "contribution": -0.012689245799556374,
+      "direction": "lower",
+      "transformed_value": 1.0
+    },
+    {
+      "feature": "categorical__SE_ERL2_Urban",
+      "contribution": 0.012593856640160083,
+      "direction": "higher",
+      "transformed_value": 1.0
+    },
+    {
+      "feature": "numeric__ERL-16",
+      "contribution": -0.007399219553917646,
+      "direction": "lower",
+      "transformed_value": -0.3970311492383831
+    },
+    {
+      "feature": "categorical__SE_ERL2_Suburban",
+      "contribution": 0.004753421582281589,
+      "direction": "higher",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "categorical__SE_ERL4_Always",
+      "contribution": -0.0043514764308929445,
+      "direction": "lower",
+      "transformed_value": 1.0
+    },
+    {
+      "feature": "categorical__SE_ERL3_Friends",
+      "contribution": 0.0015498799085617064,
+      "direction": "higher",
+      "transformed_value": 0.0
+    },
+    {
+      "feature": "categorical__SE_ERL1_Outside India",
+      "contribution": 0.0,
+      "direction": "lower",
+      "transformed_value": 0.0
+    }
+  ]
+}

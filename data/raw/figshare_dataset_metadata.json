@@ -1,0 +1,152 @@
+﻿{
+    "files":  [
+                  {
+                      "id":  50241852,
+                      "name":  "Combined_DataFile.csv",
+                      "size":  167228,
+                      "is_link_only":  false,
+                      "download_url":  "https://ndownloader.figshare.com/files/50241852",
+                      "supplied_md5":  "a46b5bee713a1ed6c7d6d0a39d932d72",
+                      "computed_md5":  "a46b5bee713a1ed6c7d6d0a39d932d72",
+                      "mimetype":  "text/csv"
+                  }
+              ],
+    "folder_structure":  {
+
+                         },
+    "authors":  [
+                    {
+                        "id":  20111100,
+                        "full_name":  "Sharisha Shanbhog",
+                        "first_name":  "Sharisha",
+                        "last_name":  "Shanbhog",
+                        "is_active":  true,
+                        "url_name":  "Sharisha_Shanbhog",
+                        "orcid_id":  "0000-0001-7890-2416"
+                    },
+                    {
+                        "id":  20129666,
+                        "full_name":  "Jeevan Medikonda",
+                        "first_name":  "Jeevan",
+                        "last_name":  "Medikonda",
+                        "is_active":  false,
+                        "url_name":  "_",
+                        "orcid_id":  "0000-0003-2271-3602"
+                    },
+                    {
+                        "id":  20129668,
+                        "full_name":  "Shweta Rai",
+                        "first_name":  "Shweta",
+                        "last_name":  "Rai",
+                        "is_active":  false,
+                        "url_name":  "_",
+                        "orcid_id":  "0000-0002-9338-5450"
+                    },
+                    {
+                        "id":  20129671,
+                        "full_name":  "Rayan Charls Mathias",
+                        "first_name":  "Rayan",
+                        "last_name":  "Charls Mathias",
+                        "is_active":  false,
+                        "url_name":  "_",
+                        "orcid_id":  "0000-0001-6612-5736"
+                    }
+                ],
+    "custom_fields":  [
+
+                      ],
+    "figshare_url":  "https://figshare.com/articles/dataset/Combined_DataFile_csvQuestionnaire_Dataset_on_Perceived_Stress_of_Students_During_Emergency_Remote_LearningQuestionnaire_Dataset_on_Perceived_Stress_of_Students_During_Emergency_Remote_Learning/27617160",
+    "download_disabled":  false,
+    "description":  "\u003cp\u003eThe Dataset is collected from Indian Higher Education Students post Covid-19 Pandemic using Questionnaire to measure their Perceived Stress levels.\u003c/p\u003e",
+    "funding":  null,
+    "funding_list":  [
+
+                     ],
+    "version":  3,
+    "status":  "public",
+    "size":  167228,
+    "created_date":  "2024-11-22T07:09:18Z",
+    "modified_date":  "2024-11-22T07:09:19Z",
+    "is_public":  true,
+    "is_confidential":  false,
+    "is_metadata_record":  false,
+    "confidential_reason":  "",
+    "metadata_reason":  "",
+    "license":  {
+                    "value":  1,
+                    "name":  "CC BY 4.0",
+                    "url":  "https://creativecommons.org/licenses/by/4.0/"
+                },
+    "tags":  [
+                 "Perceived stressors",
+                 "emergency remote learning",
+                 "higher education"
+             ],
+    "keywords":  [
+                     "Perceived stressors",
+                     "emergency remote learning",
+                     "higher education"
+                 ],
+    "categories":  [
+                       {
+                           "id":  30301,
+                           "title":  "Educational psychology",
+                           "parent_id":  30295,
+                           "path":  "/30292/30295/30301",
+                           "source_id":  "520102",
+                           "taxonomy_id":  100
+                       },
+                       {
+                           "id":  26536,
+                           "title":  "Engineering education",
+                           "parent_id":  26530,
+                           "path":  "/26212/26530/26536",
+                           "source_id":  "401002",
+                           "taxonomy_id":  100
+                       },
+                       {
+                           "id":  26143,
+                           "title":  "Higher education",
+                           "parent_id":  26134,
+                           "path":  "/26065/26134/26143",
+                           "source_id":  "390303",
+                           "taxonomy_id":  100
+                       }
+                   ],
+    "references":  [
+
+                   ],
+    "has_linked_file":  false,
+    "citation":  "Shanbhog, Sharisha; Medikonda, Jeevan; Rai, Shweta; Charls Mathias, Rayan (2024). Questionnaire Dataset on Perceived Stress of Students During Emergency Remote Learning. figshare. Dataset. https://doi.org/10.6084/m9.figshare.27617160.v3",
+    "related_materials":  [
+
+                          ],
+    "is_embargoed":  false,
+    "embargo_date":  null,
+    "embargo_type":  null,
+    "embargo_title":  "",
+    "embargo_reason":  "",
+    "embargo_options":  [
+
+                        ],
+    "id":  27617160,
+    "title":  "Questionnaire Dataset on Perceived Stress of Students During Emergency Remote Learning",
+    "doi":  "10.6084/m9.figshare.27617160.v3",
+    "handle":  "",
+    "url":  "https://api.figshare.com/v2/articles/27617160",
+    "published_date":  "2024-11-22T07:09:18Z",
+    "thumb":  "",
+    "defined_type":  3,
+    "defined_type_name":  "dataset",
+    "group_id":  null,
+    "url_private_api":  "https://api.figshare.com/v2/account/articles/27617160",
+    "url_public_api":  "https://api.figshare.com/v2/articles/27617160",
+    "url_private_html":  "https://figshare.com/account/articles/27617160",
+    "url_public_html":  "https://figshare.com/articles/dataset/Combined_DataFile_csvQuestionnaire_Dataset_on_Perceived_Stress_of_Students_During_Emergency_Remote_LearningQuestionnaire_Dataset_on_Perceived_Stress_of_Students_During_Emergency_Remote_Learning/27617160",
+    "timeline":  {
+                     "posted":  "2024-11-22T07:09:18",
+                     "firstOnline":  "2024-11-06"
+                 },
+    "resource_title":  null,
+    "resource_doi":  null
+}

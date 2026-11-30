@@ -1,0 +1,117 @@
+{
+  "artifact_kind": "approved_research",
+  "dataset_reference": "https://doi.org/10.6084/m9.figshare.27617160.v3",
+  "dataset_version": "3",
+  "target": "pss14_erl_standard_key",
+  "target_definition": "Sum of the 14 ERL-contextualized PSS items coded 0..4 after reversing items 4,5,6,7,9,10,13 as 4-response. Higher values indicate more contemporaneous self-reported perceived stress during emergency remote learning; not a diagnosis.",
+  "features": [
+    "SDD_2",
+    "SDD_3",
+    "SE_ERL1",
+    "SE_ERL2",
+    "SE_ERL3",
+    "SE_ERL4",
+    "SE_ERL7",
+    "ERL-1",
+    "ERL-2",
+    "ERL-3",
+    "ERL-4",
+    "ERL-5",
+    "ERL-6",
+    "ERL-7",
+    "ERL-8",
+    "ERL-9",
+    "ERL-10",
+    "ERL-11",
+    "ERL-12",
+    "ERL-13",
+    "ERL-14",
+    "ERL-15",
+    "ERL-16",
+    "ERL-17",
+    "ERL-18",
+    "ERL-19",
+    "ERL-20"
+  ],
+  "target_scoring_status": "Provisional: questionnaire wording and standard PSS key support this mapping; article contains conflicting item-8 sentence.",
+  "provisional": true,
+  "excluded_columns": [
+    "Count",
+    "By clicking on the “I Agree” button, I consent to be a part of the study.",
+    "SDD_1",
+    "SDD_4",
+    "SE_ERL5",
+    "SE_ERL6",
+    "PSS-1",
+    "PSS-2",
+    "PSS-3",
+    "PSS-4",
+    "PSS-5",
+    "PSS-6",
+    "PSS-7",
+    "PSS-8",
+    "PSS-9",
+    "PSS-10",
+    "PSS-11",
+    "PSS-12",
+    "PSS-13",
+    "PSS-14",
+    "pss14_standard_key",
+    "pss14_article_alternate_key"
+  ],
+  "id_columns": [
+    "Count"
+  ],
+  "group_column": null,
+  "model_name": "gradient_boosting",
+  "training_config": {
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "inner_cv_folds": 3,
+    "random_seed": 429,
+    "tune": true
+  },
+  "metrics": {
+    "train": {
+      "mae": 2.978341565329349,
+      "rmse": 3.883944303252441,
+      "r2": 0.41998318701984894
+    },
+    "test": {
+      "mae": 3.737715910896851,
+      "rmse": 4.87147298543879,
+      "r2": 0.09250651832236689
+    },
+    "cv": {
+      "mae": 3.570434788273171,
+      "rmse": 4.798581952100895,
+      "r2": 0.09444228088945654
+    },
+    "cv_mae": 3.570434788273171
+  },
+  "dataset_rows_before_cleaning": 1105,
+  "duplicate_rows_removed": 0,
+  "training_rows": 884,
+  "test_rows": 221,
+  "dependencies": {
+    "python": "3.11.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1",
+    "shap": "0.48.0"
+  },
+  "trained_at_utc": "2026-11-25T16:37:07.014840+00:00",
+  "license_reference": "https://creativecommons.org/licenses/by/4.0/",
+  "permission_reference": "Public Figshare CC BY 4.0 license record: https://api.figshare.com/v2/articles/27617160",
+  "sha256": "e58151eb75b8911cc999582bfb2c79a21860564ba5c19b4b6bde4422513bf7fc",
+  "artifact_filename": "pipeline.joblib",
+  "prediction_enabled": true,
+  "selected_hyperparameters": {
+    "regressor__learning_rate": 0.05,
+    "regressor__n_estimators": 100
+  },
+  "dataset_file_size_bytes": 167228,
+  "dataset_md5": "a46b5bee713a1ed6c7d6d0a39d932d72",
+  "dataset_sha256": "9987abb015a5c6c1dc232b3ec9bf6b0ca3dd21c5881fec3f87d611af5bdb3276",
+  "dataset_attribution": "Shanbhog et al. (2024), Figshare dataset v3, CC BY 4.0; authors do not endorse this analysis."
+}

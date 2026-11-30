@@ -1,0 +1,6 @@
+{
+  "train": 3447,
+  "validation": 739,
+  "test": 739,
+  "seed": 429
+}

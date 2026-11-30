@@ -1,0 +1,177 @@
+[
+  {
+    "baseline": 27.894422781306996,
+    "prediction": 29.296193549410923,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "F3",
+        "contribution": 0.9281495220574715
+      },
+      {
+        "feature": "F4",
+        "contribution": 0.2803554293952621
+      },
+      {
+        "feature": "F5",
+        "contribution": 0.13568519367837314
+      },
+      {
+        "feature": "F2",
+        "contribution": 0.08008062085693697
+      },
+      {
+        "feature": "F7",
+        "contribution": -0.02747763075551777
+      },
+      {
+        "feature": "F6",
+        "contribution": 0.022488233535326734
+      },
+      {
+        "feature": "F1",
+        "contribution": -0.01751060066392402
+      }
+    ]
+  },
+  {
+    "baseline": 27.894422781306996,
+    "prediction": 26.65891088123759,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "F3",
+        "contribution": -0.6790357975225662
+      },
+      {
+        "feature": "F4",
+        "contribution": -0.32418458008239204
+      },
+      {
+        "feature": "F6",
+        "contribution": -0.19513983293557716
+      },
+      {
+        "feature": "F5",
+        "contribution": -0.08983036368180382
+      },
+      {
+        "feature": "F2",
+        "contribution": 0.03793292566907542
+      },
+      {
+        "feature": "F7",
+        "contribution": 0.032256349147781735
+      },
+      {
+        "feature": "F1",
+        "contribution": -0.01751060066392402
+      }
+    ]
+  },
+  {
+    "baseline": 27.894422781306996,
+    "prediction": 30.72196656008902,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "F3",
+        "contribution": 2.53533484163751
+      },
+      {
+        "feature": "F6",
+        "contribution": 0.24011630000623063
+      },
+      {
+        "feature": "F2",
+        "contribution": -0.17280555027023242
+      },
+      {
+        "feature": "F4",
+        "contribution": 0.12922042702584854
+      },
+      {
+        "feature": "F5",
+        "contribution": 0.09809926745167698
+      },
+      {
+        "feature": "F1",
+        "contribution": -0.03467785621679074
+      },
+      {
+        "feature": "F7",
+        "contribution": 0.032256349147781735
+      }
+    ]
+  },
+  {
+    "baseline": 27.894422781306996,
+    "prediction": 30.90593394116109,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "F3",
+        "contribution": 2.9371311715325197
+      },
+      {
+        "feature": "F6",
+        "contribution": 0.167573611182596
+      },
+      {
+        "feature": "F5",
+        "contribution": -0.08983036368180382
+      },
+      {
+        "feature": "F4",
+        "contribution": 0.053652925841141806
+      },
+      {
+        "feature": "F2",
+        "contribution": -0.04636246470664772
+      },
+      {
+        "feature": "F7",
+        "contribution": -0.02747763075551777
+      },
+      {
+        "feature": "F1",
+        "contribution": 0.016823910441809368
+      }
+    ]
+  },
+  {
+    "baseline": 27.894422781306996,
+    "prediction": 30.44991213958088,
+    "additivity_verified": true,
+    "attributions": [
+      {
+        "feature": "F3",
+        "contribution": 2.53533484163751
+      },
+      {
+        "feature": "F4",
+        "contribution": -0.1730495777129785
+      },
+      {
+        "feature": "F7",
+        "contribution": 0.15172430895438074
+      },
+      {
+        "feature": "F6",
+        "contribution": 0.09503092235896135
+      },
+      {
+        "feature": "F1",
+        "contribution": -0.03467785621679074
+      },
+      {
+        "feature": "F5",
+        "contribution": -0.014658511228411494
+      },
+      {
+        "feature": "F2",
+        "contribution": -0.004214769518786165
+      }
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "rows": 4925,
+  "columns_count": 45,
+  "columns": [
+    "Unnamed: 0",
+    "sexo_bio",
+    "id_genero",
+    "edad",
+    "study_level",
+    "facultad",
+    "EU1",
+    "EU2",
+    "EU3",
+    "EU4",
+    "EU5",
+    "EU6",
+    "EU7",
+    "EU8",
+    "EU9",
+    "EU10",
+    "EU11",
+    "EU12",
+    "EU13",
+    "EU14",
+    "EU15",
+    "EU16",
+    "EU17",
+    "EU18",
+    "EU19",
+    "EU20",
+    "EU21",
+    "EU22",
+    "EU23",
+    "EU24",
+    "EU25",
+    "EU26",
+    "EU27",
+    "EU28",
+    "EU29",
+    "DASS_D",
+    "DASS_A",
+    "DASS_S",
+    "DASS_total",
+    "PWB_sel",
+    "PWB_pos",
+    "PWB_aut",
+    "PWB_env",
+    "PWB_pur",
+    "PWB_per"
+  ],
+  "dtypes": {
+    "Unnamed: 0": "int64",
+    "sexo_bio": "str",
+    "id_genero": "str",
+    "edad": "int64",
+    "study_level": "str",
+    "facultad": "str",
+    "EU1": "int64",
+    "EU2": "int64",
+    "EU3": "int64",
+    "EU4": "int64",
+    "EU5": "int64",
+    "EU6": "int64",
+    "EU7": "int64",
+    "EU8": "int64",
+    "EU9": "int64",
+    "EU10": "int64",
+    "EU11": "int64",
+    "EU12": "int64",
+    "EU13": "int64",
+    "EU14": "int64",
+    "EU15": "int64",
+    "EU16": "int64",
+    "EU17": "int64",
+    "EU18": "int64",
+    "EU19": "int64",
+    "EU20": "int64",
+    "EU21": "int64",
+    "EU22": "int64",
+    "EU23": "int64",
+    "EU24": "int64",
+    "EU25": "int64",
+    "EU26": "int64",
+    "EU27": "int64",
+    "EU28": "int64",
+    "EU29": "int64",
+    "DASS_D": "int64",
+    "DASS_A": "int64",
+    "DASS_S": "int64",
+    "DASS_total": "int64",
+    "PWB_sel": "float64",
+    "PWB_pos": "float64",
+    "PWB_aut": "float64",
+    "PWB_env": "float64",
+    "PWB_pur": "float64",
+    "PWB_per": "float64"
+  },
+  "missing_cells": 0,
+  "exact_duplicate_rows": 0,
+  "row_sequence_unique": true,
+  "row_sequence_used_as_feature": false,
+  "ussq_items": {
+    "min": 1,
+    "max": 4,
+    "distinct_response_values": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "invalid_ussq_responses": 0,
+  "dass_ranges": {
+    "DASS_D": [
+      0.0,
+      21.0
+    ],
+    "DASS_A": [
+      0.0,
+      21.0
+    ],
+    "DASS_S": [
+      0.0,
+      21.0
+    ],
+    "DASS_total": [
+      0.0,
+      126.0
+    ]
+  },
+  "ryff_stored_field_summaries": {
+    "PWB_sel": {
+      "min": 7.0,
+      "max": 42.0,
+      "mean": 30.79065989847716,
+      "sd": 7.5046312583624415,
+      "unique_values": 35
+    },
+    "PWB_pos": {
+      "min": 7.0,
+      "max": 42.0,
+      "mean": 33.70274111675127,
+      "sd": 7.5470473053390865,
+      "unique_values": 36
+    },
+    "PWB_aut": {
+      "min": 7.0,
+      "max": 42.0,
+      "mean": 28.018883248730965,
+      "sd": 6.537575634612843,
+      "unique_values": 36
+    },
+    "PWB_env": {
+      "min": 7.0,
+      "max": 42.0,
+      "mean": 29.76994923857868,
+      "sd": 6.166824326673982,
+      "unique_values": 34
+    },
+    "PWB_pur": {
+      "min": 7.0,
+      "max": 42.0,
+      "mean": 33.328730964467006,
+      "sd": 6.555313367069563,
+      "unique_values": 35
+    },
+    "PWB_per": {
+      "min": 7.0,
+      "max": 42.0,
+      "mean": 30.003045685279186,
+      "sd": 7.151217911001291,
+      "unique_values": 36
+    }
+  },
+  "target_note": "Fields are modeled as stored secondary labels; score key and subscale calculation were not independently reconstructed."
+}
